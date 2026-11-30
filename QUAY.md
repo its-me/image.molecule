@@ -7,7 +7,7 @@ Source: [github.com/its-me/image.molecule](https://github.com/its-me/image.molec
 ## Usage
 
 ```
-docker run --rm -v "$PWD:/work" -w /work ghcr.io/its-me/molecule test
+docker run --rm -v "$PWD:/work" -w /work quay.io/itsme/molecule:latest test
 ```
 
 ## Tags

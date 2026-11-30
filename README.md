@@ -5,7 +5,7 @@
 ## Usage
 
 ```
-docker run --rm -v "$PWD:/work" -w /work ghcr.io/its-me/molecule test
+docker run --rm -v "$PWD:/work" -w /work ghcr.io/its-me/molecule:latest test
 ```
 
 ## Tags
