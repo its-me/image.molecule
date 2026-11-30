@@ -12,9 +12,9 @@ ENV PIP_DISABLE_PIP_VERSION_CHECK=1 \
     PIP_ROOT_USER_ACTION=ignore
 
 RUN apk upgrade --no-cache \
- && apk add --no-cache git openssh-client
+ && apk add --no-cache git openssh-client docker-cli
 
-RUN pip install --no-cache-dir "molecule==${MOLECULE_VERSION}"
+RUN pip install --no-cache-dir "molecule==${MOLECULE_VERSION}" "molecule-plugins[docker]"
 
 RUN molecule --version
 

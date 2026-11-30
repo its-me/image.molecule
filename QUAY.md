@@ -1,13 +1,13 @@
 # molecule
 
-[Molecule](https://github.com/ansible/molecule) packaged as a multi-arch Docker image, built on the official `python:alpine` image with `git` and `openssh-client` included. Only Molecule's built-in `default` driver is available; no driver plugins are installed.
+[Molecule](https://github.com/ansible/molecule) packaged as a multi-arch Docker image, built on the official `python:alpine` image with the Docker driver from [molecule-plugins](https://github.com/ansible-community/molecule-plugins), the Docker CLI, `git` and `openssh-client` included.
 
 Source: [github.com/its-me/image.molecule](https://github.com/its-me/image.molecule)
 
 ## Usage
 
 ```
-docker run --rm -v "$PWD:/work" -w /work quay.io/itsme/molecule:latest test
+docker run --rm -v "$PWD:/work" -w /work -v /var/run/docker.sock:/var/run/docker.sock quay.io/itsme/molecule:latest test
 ```
 
 ## Tags
